@@ -1,0 +1,35 @@
+.hero-section {
+    background: url('img\heroimg.jpg') no-repeat;
+    background-size: cover;
+    height: 100vh;
+    position: relative;
+  
+  }
+  .hero-section h1{
+  text-align:left;
+  }
+  
+  .hero-section .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:start;
+    position: relative;
+    z-index: 2;
+    margin:60px;
+    padding: 0;
+    max-width:740px;
+    
+  }
+  .btn{
+    border:1px solid white;
+  }
+  .btn2{
+    color: white !important;
+    background-color: transparent ;
+  }
+  .btn:hover{
+    background-color: #2563eb;
+    transform: scale(1.1);
+    border: none;
+  }
+  

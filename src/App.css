@@ -1,0 +1,6 @@
+.cursor-pointer {
+    cursor: pointer;
+  }
+  .no-copy {
+    user-select: none;
+  }

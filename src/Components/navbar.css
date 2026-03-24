@@ -1,0 +1,50 @@
+.navbar{
+ padding:5px 10px;
+}
+.logo{
+    height:45px;
+    margin-right: 6px;
+}
+.navbar-dmaan{
+    color: #2563eb;
+    font-weight: bold;  
+    font-size:30px;
+    text-decoration: none;
+}
+ ul li{
+    padding: 0 10px;
+ }
+a> span{
+    color: #6c757d;
+    font-size: 1.25rem;
+   
+}
+.btn{
+ margin-left: 18px;
+ font-weight: 500;
+ color: white !important;
+ background-color: #2563eb;
+}
+
+@media only screen and (max-width: 768px) {
+    
+    .navbar{
+        padding:8px;
+       }
+       .navbar-dmaan{
+        font-size:20px;
+    }
+    a> span{
+        font-size:1rem; 
+    }
+       .logo{
+        height:30px;
+    }
+    .btn{
+        margin:10px;
+        
+        
+       }
+  
+    
+  }

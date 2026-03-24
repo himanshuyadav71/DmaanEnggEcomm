@@ -1,0 +1,24 @@
+.color{
+  background-color: rgba(186, 189, 188, 0.205) ;
+}
+
+.product-section {
+  .card-img-top {
+    height: 250px;
+    object-fit: cover;
+  }
+  
+  
+  body {
+    margin: 0;
+    padding: 0;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .product-section{
+    .container {
+      max-width:80vw;
+      
+    }
+  }
+}
