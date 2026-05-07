@@ -1,0 +1,364 @@
+﻿Database is connected!
+python : Traceback (most 
+recent call last):
+At line:1 char:1
++ python manage.py check 
+2>&1 | Out-File -Encoding 
+utf8 error_utf8.log
++ 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: (Trace  
+  back (most recent call    
+ last)::String) [], Remo    
+teException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\db\backends\utils.py", 
+line 103, in _execute
+    return 
+self.cursor.execute(sql)
+           
+~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\db\backends\sqlite3\bas
+e.py", line 350, in execute
+    return 
+super().execute(query)
+           
+~~~~~~~~~~~~~~~^^^^^^^
+sqlite3.OperationalError: 
+no such table: user
+
+The above exception was the 
+direct cause of the 
+following exception:
+
+Traceback (most recent call 
+last):
+  File "C:\Users\Bharti\OneD
+rive\Desktop\Work\Internship
+\DmaanEngg-Backend-main\Dmaa
+nEnggbackend\manage.py", 
+line 22, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Bharti\OneD
+rive\Desktop\Work\Internship
+\DmaanEngg-Backend-main\Dmaa
+nEnggbackend\manage.py", 
+line 18, in main
+    execute_from_command_lin
+e(sys.argv)
+    ~~~~~~~~~~~~~~~~~~~~~~~~
+~^^^^^^^^^^
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\core\management\__init_
+_.py", line 442, in 
+execute_from_command_line
+    utility.execute()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\core\management\__init_
+_.py", line 436, in execute
+    self.fetch_command(subco
+mmand).run_from_argv(self.ar
+gv)
+    ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+^^^
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\core\management\base.py
+", line 413, in 
+run_from_argv
+    self.execute(*args, 
+**cmd_options)
+    ~~~~~~~~~~~~^^^^^^^^^^^^
+^^^^^^^^^^
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\core\management\base.py
+", line 459, in execute
+    output = 
+self.handle(*args, 
+**options)
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\core\management\command
+s\check.py", line 81, in 
+handle
+    self.check(
+    ~~~~~~~~~~^
+        
+app_configs=app_configs,
+        
+^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        databases=options["d
+atabases"],
+        ^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\core\management\base.py
+", line 486, in check
+    all_issues = 
+checks.run_checks(
+        
+app_configs=app_configs,
+    ...<2 lines>...
+        databases=databases,
+    )
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\core\checks\registry.py
+", line 88, in run_checks
+    new_errors = check(app_c
+onfigs=app_configs, 
+databases=databases)
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\core\checks\urls.py", 
+line 16, in check_url_config
+    return 
+check_resolver(resolver)
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\core\checks\urls.py", 
+line 26, in check_resolver
+    return check_method()
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\urls\resolvers.py", 
+line 531, in check
+    for pattern in 
+self.url_patterns:
+                   
+^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\utils\functional.py", 
+line 47, in __get__
+    res = instance.__dict__[
+self.name] = 
+self.func(instance)
+                            
+             
+~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\urls\resolvers.py", 
+line 718, in url_patterns
+    patterns = getattr(self.
+urlconf_module, 
+"urlpatterns", 
+self.urlconf_module)
+                       
+^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\utils\functional.py", 
+line 47, in __get__
+    res = instance.__dict__[
+self.name] = 
+self.func(instance)
+                            
+             
+~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\urls\resolvers.py", 
+line 711, in urlconf_module
+    return import_module(sel
+f.urlconf_name)
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\importlib\__init
+__.py", line 88, in 
+import_module
+    return _bootstrap._gcd_i
+mport(name[level:], 
+package, level)
+           ~~~~~~~~~~~~~~~~~
+~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^
+  File "<frozen 
+importlib._bootstrap>", 
+line 1387, in _gcd_import
+  File "<frozen 
+importlib._bootstrap>", 
+line 1360, in _find_and_load
+  File "<frozen 
+importlib._bootstrap>", 
+line 1331, in 
+_find_and_load_unlocked
+  File "<frozen 
+importlib._bootstrap>", 
+line 935, in _load_unlocked
+  File "<frozen importlib._b
+ootstrap_external>", line 
+1026, in exec_module
+  File "<frozen 
+importlib._bootstrap>", 
+line 488, in 
+_call_with_frames_removed
+  File "C:\Users\Bharti\OneD
+rive\Desktop\Work\Internship
+\DmaanEngg-Backend-main\Dmaa
+nEnggbackend\DmaanEnggbacken
+d\urls.py", line 27, in 
+<module>
+    path("users/", 
+include("Users.urls")),
+                   
+~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\urls\conf.py", line 
+39, in include
+    urlconf_module = import_
+module(urlconf_module)
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\importlib\__init
+__.py", line 88, in 
+import_module
+    return _bootstrap._gcd_i
+mport(name[level:], 
+package, level)
+           ~~~~~~~~~~~~~~~~~
+~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^
+  File "<frozen 
+importlib._bootstrap>", 
+line 1387, in _gcd_import
+  File "<frozen 
+importlib._bootstrap>", 
+line 1360, in _find_and_load
+  File "<frozen 
+importlib._bootstrap>", 
+line 1331, in 
+_find_and_load_unlocked
+  File "<frozen 
+importlib._bootstrap>", 
+line 935, in _load_unlocked
+  File "<frozen importlib._b
+ootstrap_external>", line 
+1026, in exec_module
+  File "<frozen 
+importlib._bootstrap>", 
+line 488, in 
+_call_with_frames_removed
+  File "C:\Users\Bharti\OneD
+rive\Desktop\Work\Internship
+\DmaanEngg-Backend-main\Dmaa
+nEnggbackend\Users\urls.py",
+ line 2, in <module>
+    from .views import 
+UserListCreateView, UserDeta
+ilView,GetUserByEmail
+  File "C:\Users\Bharti\OneD
+rive\Desktop\Work\Internship
+\DmaanEngg-Backend-main\Dmaa
+nEnggbackend\Users\views.py"
+, line 17, in <module>
+    cursor.execute("SELECT 
+* FROM user;")
+    ~~~~~~~~~~~~~~^^^^^^^^^^
+^^^^^^^^^^^^^
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\db\backends\utils.py", 
+line 122, in execute
+    return 
+super().execute(sql, params)
+           
+~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\db\backends\utils.py", 
+line 79, in execute
+    return 
+self._execute_with_wrappers(
+           
+~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, 
+many=False, 
+executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\db\backends\utils.py", 
+line 92, in 
+_execute_with_wrappers
+    return executor(sql, 
+params, many, context)
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\db\backends\utils.py", 
+line 100, in _execute
+    with self.db.wrap_databa
+se_errors:
+         
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\db\utils.py", line 91, 
+in __exit__
+    raise dj_exc_value.with_
+traceback(traceback) from 
+exc_value
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\db\backends\utils.py", 
+line 103, in _execute
+    return 
+self.cursor.execute(sql)
+           
+~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Bharti\AppD
+ata\Local\Programs\Python\Py
+thon313\Lib\site-packages\dj
+ango\db\backends\sqlite3\bas
+e.py", line 350, in execute
+    return 
+super().execute(query)
+           
+~~~~~~~~~~~~~~~^^^^^^^
+django.db.utils.OperationalE
+rror: no such table: user
